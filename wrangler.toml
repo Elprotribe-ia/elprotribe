@@ -1,10 +1,11 @@
-name = "elpro-tribe"
+name = "elprotribe"
 compatibility_date = "2026-12-23"
 pages_build_output_dir = "./dist"
 
 # Configure D1 binding and secrets in the Cloudflare dashboard before enabling
 # persistence or provider calls. Never commit API keys.
 # [[d1_databases]]
-# binding = "DB"
-# database_name = "elpro-tribe"
-# database_id = "REPLACE_WITH_DATABASE_ID"
+[[d1_databases]]
+binding = "DB"
+database_name = "elprotribe"
+database_id = "7d4a52b2-97f5-4f67-a681-6ee7c04ef1bb"
