@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "ELPRO TRIBE",
+  "short_name": "ELPRO",
+  "description": "Plateforme intelligente multi-agents ELPRO TRIBE.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070d18",
+  "theme_color": "#07101f",
+  "icons": [
+    {
+      "src": "/icons/elprotribe-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
