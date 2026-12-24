@@ -11,10 +11,10 @@
   "theme_color": "#07101f",
   "icons": [
     {
-      "src": "/icons/elprotribe-icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "/icons/elprotribe-app-icon.webp",
+      "sizes": "128x128",
+      "type": "image/webp",
+      "purpose": "any"
     }
   ]
 }
