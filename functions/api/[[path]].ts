@@ -2,8 +2,8 @@ import { getAgentRoster } from "../../src/core/orchestrator";
 
 interface Env {
   DB?: D1Database;
-  AI_GATEWAY_URL?: string;
-  AI_API_KEY?: string;
+  GEMINI_API_KEY?: string;
+  ELPRO_API_TOKEN?: string;
 }
 
 const json = (data: unknown, status = 200) =>
@@ -23,7 +23,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
       version: "0.1.0",
       services: {
         database: env.DB ? "configured" : "not_configured",
-        ai: env.AI_GATEWAY_URL && env.AI_API_KEY ? "configured" : "not_configured",
+        ai: env.GEMINI_API_KEY && env.ELPRO_API_TOKEN ? "configured" : "not_configured",
         sandbox: "disabled",
       },
     });
